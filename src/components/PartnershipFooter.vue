@@ -35,7 +35,7 @@ const isFormValid = computed(() => {
 
 const whatsappUrl = computed(() => {
   const text = [
-    'Hello Noviiee Adventures Co. Ltd,',
+    'Hello Noviie Adventures Limited,',
     `Name: ${form.name.trim() || 'Prospective Partner'}`,
     form.organization.trim() ? `Organization: ${form.organization.trim()}` : '',
     `Interest: ${form.interest}`,
@@ -160,16 +160,17 @@ const resetForm = () => {
           </div>
 
           <div class="declaration-card">
-            <div class="decl-top">
-              <FileCheck2 :size="20" />
-              <span>Official Declaration • {{ partnerData.declaration.date }}</span>
-            </div>
-            <p class="decl-text">{{ partnerData.declaration.statement }}</p>
-            <div class="decl-meta">
-              <strong>{{ partnerData.declaration.company }}</strong>
-              <span>{{ partnerData.declaration.location }}</span>
-            </div>
-          </div>
+  <div class="decl-top">
+    <FileCheck2 :size="20" />
+    <span>{{ partnerData.whyUs.badge }}</span>
+  </div>
+  <h3 class="why-heading">{{ partnerData.whyUs.heading }}</h3>
+  <ul class="why-list">
+    <li v-for="point in partnerData.whyUs.points" :key="point">
+      {{ point }}
+    </li>
+  </ul>
+</div>
         </div>
 
         <!-- Right: Simple Inquiry Form -->
@@ -177,8 +178,8 @@ const resetForm = () => {
           <div class="form-head">
             <Handshake :size="22" class="form-icon" />
             <div>
-              <h3>Send a Partnership Inquiry</h3>
-              <p>Reach out for grant due diligence, investment, or produce supply.</p>
+              <h3>Send an Order or Inquiry</h3>
+              <p>Contact us for produce availability, pricing, or farm visits.</p>
             </div>
           </div>
 
@@ -249,7 +250,7 @@ const resetForm = () => {
     </label>
 
     <label class="field">
-      <span>Partnership Interest</span>
+      <span>What Are You Looking For?</span>
       <select v-model="form.interest">
         <option
           v-for="option in partnerData.partnershipTypes"
@@ -267,7 +268,7 @@ const resetForm = () => {
     <textarea
       v-model="form.message"
       rows="4"
-      placeholder="Share details on grant guidelines, site visits, or off-take orders..."
+      placeholder="Tell us the quantities you need, preferred delivery/pickup dates, or any questions..."
     />
   </label>
 
@@ -303,7 +304,7 @@ const resetForm = () => {
       <div class="footer-brand">
         <div class="footer-logo">
           <Sprout :size="20" />
-          <span>Noviiee Adventures Co. Ltd</span>
+          <span>{{ partnerData.companyName }}</span>
         </div>
         <p class="footer-loc">
           <MapPin :size="15" />
@@ -319,7 +320,8 @@ const resetForm = () => {
       </nav>
 
       <p class="footer-copy">
-        © 2026 Noviiee Adventures Co. Ltd • Integrated Poultry &amp; Mixed Livestock Project
+          <small>&copy; {{ new Date().getFullYear() }} {{ partnerData.companyName }}. Integrated Poultry &amp; Mixed Livestock Project. All rights reserved.</small>
+
       </p>
     </div>
   </footer>

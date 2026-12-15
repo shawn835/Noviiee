@@ -12,83 +12,176 @@ import boreholeImg from '../assets/images/borehole.jpg'
 
 export const navLinks = [
   { id: 'overview', label: 'Overview' },
-  { id: 'about', label: 'About & Impact' },
-  { id: 'enterprises', label: 'Value Chains' },
-  { id: 'financials', label: 'Budget & Roadmap' },
-  { id: 'sustainability', label: 'Sustainability' },
-  { id: 'gallery', label: 'Gallery' }
+  { id: 'about', label: 'About Us' },
+  { id: 'enterprises', label: 'Our Livestock' },
+  { id: 'gallery', label: 'Gallery' },
+  { id: 'sustainability', label: 'Farm Standards' }
 ]
 
 export const heroData = {
-  companyName: 'Noviiee Adventures Co. Ltd',
+  companyName: 'Noviie Adventures Limited',
   location: 'Naivasha Sub-County, Nakuru County • Kenya',
-  headline: 'Integrated Poultry & Mixed Livestock Farming for Sustainable Food Security',
+  headline: 'Fresh Indigenous Poultry, Sheep & Goat Farming in Naivasha',
   subheadline:
-    'Scaling a women- and youth-led commercial agribusiness on 5–10 acres of borehole-equipped land—combining indigenous poultry, meat sheep, meat goats, and dairy goats.',
-  fundingBadge: 'KSh 8,000,000 Funding Proposal',
-  durationBadge: '24-Month Execution Plan',
+    'Noviie Adventures Limited raises healthy indigenous Kienyeji chickens, meat sheep, meat goats, and dairy goats on 5–10 acres of borehole-irrigated pastureland.',
+  farmBadge: 'Naivasha Farm Direct',
+  farmHeadlineBadge: 'Poultry • Meat Sheep • Meat & Dairy Goats',
+  farmNote: 'Supplying households, hotels, butcheries & livestock buyers',
   heroImage: heroFarmImg,
   heroImageAlt: 'Free-range indigenous poultry grazing on lush green pasture in Naivasha',
   highlights: [
     {
       icon: 'MapPin',
       value: '5–10 Acres',
-      label: 'Family land with dedicated fodder & grazing zones'
+      label: 'Dedicated grazing paddocks and on-farm fodder plots'
     },
     {
       icon: 'Droplets',
       value: 'Borehole Water',
-      label: 'On-site water supply supporting year-round output'
+      label: 'Reliable on-site water supply for year-round production'
     },
     {
       icon: 'Sprout',
-      value: '4 Value Chains',
+      value: '4 Farm Units',
       label: 'Indigenous chicken, meat sheep, meat & dairy goats'
     },
     {
       icon: 'Users',
       value: 'Women & Youth Led',
-      label: 'Majority shareholding driving inclusive rural jobs'
+      label: 'Kenyan agribusiness creating local rural employment'
     }
   ]
 }
 
 export const aboutData = {
-  eyebrow: 'Company Profile & Social Impact',
+  eyebrow: 'About Our Farm',
   title: 'Rooted in Naivasha, Led by Women & Youth',
-  lead: 'Noviiee Adventures Co. Ltd is transitioning an active small-scale poultry operation into a structured, commercially viable mixed livestock enterprise.',
+  lead: 'Noviie Adventures Limited is a registered Kenyan agribusiness dedicated to ethical, commercial poultry and small-ruminant farming.',
   companyFacts: [
     {
-      label: 'Legal Entity',
-      value: 'Registered Limited Company (Kenya)',
+      label: 'Registered Business',
+      value: 'Noviie Adventures Limited (Kenya)',
       icon: 'Building2'
     },
     {
-      label: 'Current Baseline',
-      value: 'Below 500 Indigenous Birds',
+      label: 'Core Focus',
+      value: 'Indigenous Poultry, Sheep & Goats',
       icon: 'Bird'
     },
     {
       label: 'Land & Water Base',
-      value: '5–10 Acres Family Land + Borehole',
+      value: '5–10 Acres Pastureland + Borehole',
       icon: 'LandPlot'
     },
     {
-      label: 'Policy Alignment',
-      value: 'KeLCoP Naivasha Priority Value Chains',
+      label: 'Market Reach',
+      value: 'Naivasha, Nakuru & Regional Buyers',
       icon: 'Award'
     }
   ],
   empowerment: {
-    badge: 'Inclusive Governance',
-    heading: 'Majority Women & Youth Shareholding',
+    badge: 'Who We Are',
+    heading: 'Majority Women & Youth Ownership',
     summary:
-      'Women and youth (including shareholding in the 18–35 age bracket) collectively hold the majority stake, placing decision-making, agribusiness skills, and rural job creation at the center of farm growth.',
+      'Owned and driven predominantly by women and youth (ages 18–35), our farm combines modern animal husbandry with sustainable land stewardship to supply quality farm produce and create local jobs.',
     pillars: [
-      'Women-led strategic & financial decision-making',
-      'Hands-on youth involvement in livestock & poultry management',
-      'Direct farm jobs plus market linkages for local input suppliers',
-      'Outreach & breeding stock supply for neighbouring smallholders'
+      'Women-led farm operations and quality assurance',
+      'Hands-on youth leadership in livestock & poultry husbandry',
+      'Direct rural employment and partnerships with local agro-suppliers',
+      'Quality breeding stock and knowledge sharing with neighbouring farmers'
+    ]
+  }
+}
+
+export const sustainabilityData = {
+  eyebrow: 'How We Farm',
+  title: 'Sustainable Practices & Animal Health Standards',
+  lead: 'Healthy animals, clean water, and regenerative soil management ensure consistent, high-quality produce for our customers.',
+  pillars: [
+    {
+      title: 'Environmental & Water Stewardship',
+      icon: 'Leaf',
+      points: [
+        'Organic manure recycled directly into on-farm fodder and pasture plots',
+        'Responsible borehole water management and efficient trough systems',
+        'On-farm hay and fodder cultivation for balanced, natural nutrition',
+        'Full compliance with Kenyan environmental and agricultural standards'
+      ]
+    },
+    {
+      title: 'Animal Health & Biosecurity',
+      icon: 'ClipboardCheck',
+      points: [
+        'Strict vaccination schedules and routine veterinary supervision',
+        'Ventilated, raised livestock housing and hygienic poultry coops',
+        'Clean milk-handling and post-harvest hygiene protocols',
+        'Detailed flock, herd, and breeding health records'
+      ]
+    }
+  ],
+  risks: [
+    {
+      risk: 'Herd & Flock Health',
+      mitigation: 'Preventive vaccination programmes, regular vet checks, and strict biosecurity.'
+    },
+    {
+      risk: 'Year-Round Water Supply',
+      mitigation: 'Dedicated borehole infrastructure with elevated storage tanks and clean troughs.'
+    },
+    {
+      risk: 'Consistent Nutrition',
+      mitigation: 'On-farm Super Napier and hay conservation paired with balanced mineral feeds.'
+    },
+    {
+      risk: 'Reliable Off-Take Supply',
+      mitigation: 'Planned breeding and batch cycles for steady egg, milk, and meat availability.'
+    },
+    {
+      risk: 'Climate Resilience',
+      mitigation: 'Drought-tolerant fodder varieties and hardy indigenous livestock genetics.'
+    },
+    {
+      risk: 'Quality & Traceability',
+      mitigation: 'Structured farm logs tracking animal health, feed inputs, and batch quality.'
+    }
+  ]
+}
+
+export const partnerData = {
+  eyebrow: 'Orders & Inquiries',
+  title: 'Get in Touch With Noviie Adventures Limited',
+  lead: 'Looking for farm-fresh indigenous eggs, quality chevon and mutton, dairy goat milk, or breeding stock? Reach out to our Naivasha farm team.',
+  companyName: 'Noviie Adventures Limited',
+  contact: {
+    location: 'Naivasha Sub-County, Nakuru County, Kenya',
+    email: 'noviieeadventures@gmail.com', // Replace with actual email
+    phoneDisplay: '+254 722 380 138',     // Replace with actual phone
+    whatsappNumber: '254722380138'        // Replace with actual WhatsApp (no +)
+  },
+  revenueStreams: [
+    'Indigenous Kienyeji chickens',
+    'Farm-fresh table eggs',
+    'Meat sheep & chevon goats',
+    'Quality breeding stock',
+    'Fresh dairy goat milk',
+    'Organic farm manure'
+  ],
+  targetBuyers:
+    'Households, hotels, restaurants, butcheries, livestock traders, milk buyers & agricultural cooperatives.',
+  partnershipTypes: [
+    'Indigenous Chicken & Egg Order',
+    'Sheep & Goat Meat Supply (Butchery / Hotel)',
+    'Fresh Dairy Goat Milk Inquiry',
+    'Breeding Stock Purchase',
+    'General / Business Partnership Inquiry'
+  ],
+  whyUs: {
+    badge: 'Farm-Direct Supply • Naivasha',
+    heading: 'Why Source From Noviiee Farm?',
+    points: [
+      'Pasture-raised indigenous poultry, sheep, and goats fed on clean on-farm fodder',
+      'Strict veterinary care and hygienic milk and poultry handling',
+      'Flexible supply for both individual buyers and commercial hospitality/butchery orders'
     ]
   }
 }
@@ -127,7 +220,7 @@ export const enterprisesData = {
       summary:
         'Establishing a structured sheep-rearing unit focused on fast weight gain, breeding, and meat markets.',
       activities: [
-        'Acquisition of healthy, adaptable breeding ewes & rams',
+        'Selection of healthy, adaptable breeding ewes & rams',
         'Dedicated raised/ventilated sheep housing & fencing',
         'Managed grazing paddocks and supplemental feeding',
         'Off-take agreements with local butcheries & traders'
@@ -181,223 +274,7 @@ export const enterprisesData = {
     }
   ]
 }
-export const financialsData = {
-  eyebrow: 'Capital Allocation & Execution',
-  title: 'KSh 8,000,000 Budget & 24-Month Rollout',
-  lead: 'Indicative capital plan structured for disciplined procurement, infrastructure readiness, herd/flock scaling, and commercial market entry.',
-  totalBudget: 8000000,
-  budgetNote:
-    'Budget figures are indicative and will be supported by supplier quotations, technical/borehole assessments, and a detailed procurement schedule prior to implementation.',
-  budgetItems: [
-    {
-      id: 'goat-dairy-goat',
-      component: 'Goat and dairy goat acquisition',
-      amount: 1250000,
-      group: 'livestock'
-    },
-    {
-      id: 'sheep-acq',
-      component: 'Sheep acquisition',
-      amount: 850000,
-      group: 'livestock'
-    },
-    {
-      id: 'poultry-stock',
-      component: 'Poultry stock and production inputs',
-      amount: 450000,
-      group: 'livestock'
-    },
-    {
-      id: 'livestock-housing',
-      component: 'Livestock housing and fencing',
-      amount: 850000,
-      group: 'infrastructure'
-    },
-    {
-      id: 'chicken-housing',
-      component: 'Indigenous chicken housing and equipment',
-      amount: 750000,
-      group: 'infrastructure'
-    },
-    {
-      id: 'borehole-water',
-      component: 'Borehole distribution and water storage',
-      amount: 550000,
-      group: 'infrastructure'
-    },
-    {
-      id: 'fodder-feed',
-      component: 'Fodder production and feed equipment',
-      amount: 900000,
-      group: 'operations'
-    },
-    {
-      id: 'milk-marketing',
-      component: 'Milk handling and livestock marketing facilities',
-      amount: 500000,
-      group: 'operations'
-    },
-    {
-      id: 'vet-health',
-      component: 'Veterinary services and animal health',
-      amount: 300000,
-      group: 'operations'
-    },
-    {
-      id: 'working-capital',
-      component: 'Working capital and contingency',
-      amount: 1600000,
-      group: 'capital'
-    }
-  ],
-  phases: [
-    {
-      id: 'phase-1',
-      period: 'Months 1–3',
-      title: 'Project Preparation',
-      deliverables: [
-        'Secure written family land-use consent & complete site assessment',
-        'Verify borehole yield/capacity and water quality',
-        'Obtain required regulatory approvals & finalize procurement planning'
-      ]
-    },
-    {
-      id: 'phase-2',
-      period: 'Months 4–6',
-      title: 'Infrastructure Development',
-      deliverables: [
-        'Construct indigenous poultry housing and sheep/goat enclosures',
-        'Install water storage tanks, pumping, and distribution lines',
-        'Prepare and establish fodder production areas'
-      ]
-    },
-    {
-      id: 'phase-3',
-      period: 'Months 7–12',
-      title: 'Livestock Acquisition & Production',
-      deliverables: [
-        'Acquire indigenous poultry, meat sheep, meat goats, and dairy goats',
-        'Launch routine vaccination, veterinary care, and biosecurity protocols',
-        'Commence fodder harvesting and structured farm record-keeping'
-      ]
-    },
-    {
-      id: 'phase-4',
-      period: 'Months 13–18',
-      title: 'Commercial Operations',
-      deliverables: [
-        'Scale poultry, milk, sheep, and goat output toward commercial targets',
-        'Build steady buyer relationships and reliable supply schedules',
-        'Refine breeding management and feed efficiency'
-      ]
-    },
-    {
-      id: 'phase-5',
-      period: 'Months 19–24',
-      title: 'Consolidation & Expansion',
-      deliverables: [
-        'Evaluate production volumes, revenue, and financial performance',
-        'Strengthen market off-take and review local job/community impact',
-        'Plan the next commercial expansion phase'
-      ]
-    }
-  ],
-  outcomes: [
-    'Higher indigenous chicken & egg output',
-    'Active sheep, meat goat & dairy goat units',
-    'Reliable on-farm fodder & borehole water access',
-    'Direct & indirect rural employment growth'
-  ]
-}
 
-export const sustainabilityData = {
-  eyebrow: 'Stewardship, Governance & Resilience',
-  title: 'Built for Environmental & Operational Accountability',
-  lead: 'Responsible resource management, structured record-keeping, and proactive risk controls safeguard both farm productivity and partner funds.',
-  pillars: [
-    {
-      title: 'Environmental & Social Sustainability',
-      icon: 'Leaf',
-      points: [
-        'Manure recycling to fertilize on-farm fodder and crop plots',
-        'Borehole water conservation and efficient trough reticulation',
-        'High animal welfare, vaccination, and responsible veterinary use',
-        'Full compliance with environmental and water-use approvals'
-      ]
-    },
-    {
-      title: 'Management & Financial Accountability',
-      icon: 'ClipboardCheck',
-      points: [
-        'Active director oversight paired with dedicated daily farm management',
-        'Auditable financial, procurement, and employment registers',
-        'Detailed livestock, veterinary, production, and sales logs',
-        'Ring-fenced grant utilization with scheduled donor progress reports'
-      ]
-    }
-  ],
-  risks: [
-    {
-      risk: 'Animal Diseases',
-      mitigation: 'Routine vaccination schedules, veterinary supervision, and strict farm biosecurity.'
-    },
-    {
-      risk: 'Water Shortages',
-      mitigation: 'Preventive borehole maintenance, elevated storage tanks, and water-saving lines.'
-    },
-    {
-      risk: 'Feed Price Volatility',
-      mitigation: 'On-farm fodder and hay production supplemented by alternative feed sourcing.'
-    },
-    {
-      risk: 'Market Fluctuations',
-      mitigation: 'Diversified off-take across traders, butcheries, hotels, milk buyers, and cooperatives.'
-    },
-    {
-      risk: 'Climate Variability',
-      mitigation: 'Climate-smart fodder cultivation, feed conservation, and resilient indigenous genetics.'
-    },
-    {
-      risk: 'Financial & Procurement Risk',
-      mitigation: 'Transparent supplier quotes, budget tracking, and segregated project accounting.'
-    }
-  ]
-}
-
- export const partnerData = {
-  eyebrow: 'Funding & Commercial Off-Take',
-  title: 'Partner With Noviiee Adventures Co. Ltd',
-  lead: 'We welcome agricultural development grants, women and youth enterprise programmes, strategic partnerships, and commercial off-take buyers.',
-  contact: {
-    location: 'Naivasha Sub-County, Nakuru County, Kenya',
-    email: 'noviieeadventures.ke@gmail.com',
-    phoneDisplay: '+254 722 380 138',
-    whatsappNumber: '254722380138'
-  },
-  revenueStreams: [
-    'Indigenous chicken & table eggs',
-    'Meat sheep & meat goats',
-    'Quality breeding livestock',
-    'Fresh dairy goat milk',
-    'Organic manure & farm by-products'
-  ],
-  targetBuyers:
-    'Hotels, restaurants, butcheries, livestock traders, milk buyers & agricultural cooperatives.',
-  partnershipTypes: [
-    'Non-Repayable Agricultural Grant (Preferred)',
-    'Women & Youth Agribusiness Programme',
-    'Livestock Commercialization Partnership',
-    'Strategic Investment / Blended Finance',
-    'Commercial Off-Take / Supply Agreement'
-  ],
-  declaration: {
-    company: 'Noviiee Adventures Co. Ltd',
-    location: 'Naivasha Sub-County, Nakuru County, Kenya',
-    date: 'December 2026',
-    statement:
-      'All funding received will be utilized exclusively for approved agricultural project activities in full compliance with applicable Kenyan laws, environmental regulations, and institutional due-diligence standards.'
-  }
-}
 
 
 

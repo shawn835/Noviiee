@@ -28,7 +28,7 @@ const iconMap = {
               <span>Explore Value Chains</span>
               <ArrowRight :size="18" />
             </a>
-            <a href="#financials" class="btn btn-outline">View KSh 8M Plan</a>
+           <a href="#partner" class="btn btn-outline">Order &amp; Inquire</a>
           </div>
         </div>
 
@@ -38,10 +38,10 @@ const iconMap = {
           </div>
 
           <div class="funding-card">
-            <span class="funding-tag">{{ heroData.durationBadge }}</span>
-            <strong class="funding-amount">{{ heroData.fundingBadge }}</strong>
-            <span class="funding-note">Aligned with KeLCoP Naivasha Priorities</span>
-          </div>
+  <span class="funding-tag">{{ heroData.farmBadge }}</span>
+  <strong class="funding-amount">{{ heroData.farmHeadlineBadge }}</strong>
+  <span class="funding-note">{{ heroData.farmNote }}</span>
+</div>
         </div>
       </div>
 
