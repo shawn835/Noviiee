@@ -19,11 +19,11 @@ export const navLinks = [
 ]
 
 export const heroData = {
-  companyName: 'Noviie Adventures Limited',
+  companyName: 'Noviie Aventures Limited',
   location: 'Naivasha Sub-County, Nakuru County • Kenya',
   headline: 'Fresh Indigenous Poultry, Sheep & Goat Farming in Naivasha',
   subheadline:
-    'Noviie Adventures Limited raises healthy indigenous Kienyeji chickens, meat sheep, meat goats, and dairy goats on 5–10 acres of borehole-irrigated pastureland.',
+    'Noviie Aventures Limited raises healthy indigenous Kienyeji chickens, meat sheep, meat goats, and dairy goats on 5–10 acres of borehole-irrigated pastureland.',
   farmBadge: 'Naivasha Farm Direct',
   farmHeadlineBadge: 'Poultry • Meat Sheep • Meat & Dairy Goats',
   farmNote: 'Supplying households, hotels, butcheries & livestock buyers',
@@ -56,11 +56,11 @@ export const heroData = {
 export const aboutData = {
   eyebrow: 'About Our Farm',
   title: 'Rooted in Naivasha, Led by Women & Youth',
-  lead: 'Noviie Adventures Limited is a registered Kenyan agribusiness dedicated to ethical, commercial poultry and small-ruminant farming.',
+  lead: 'Noviie Aventures Limited is a registered Kenyan agribusiness dedicated to ethical, commercial poultry and small-ruminant farming.',
   companyFacts: [
     {
       label: 'Registered Business',
-      value: 'Noviie Adventures Limited (Kenya)',
+      value: 'Noviie Aventures Limited (Kenya)',
       icon: 'Building2'
     },
     {
@@ -149,12 +149,12 @@ export const sustainabilityData = {
 
 export const partnerData = {
   eyebrow: 'Orders & Inquiries',
-  title: 'Get in Touch With Noviie Adventures Limited',
+  title: 'Get in Touch With Noviie Aventures Limited',
   lead: 'Looking for farm-fresh indigenous eggs, quality chevon and mutton, dairy goat milk, or breeding stock? Reach out to our Naivasha farm team.',
-  companyName: 'Noviie Adventures Limited',
+  companyName: 'Noviie Aventures Limited',
   contact: {
     location: 'Naivasha Sub-County, Nakuru County, Kenya',
-    email: 'noviieeadventures@gmail.com', // Replace with actual email
+    email: 'noviieeAventures@gmail.com', // Replace with actual email
     phoneDisplay: '+254 722 380 138',     // Replace with actual phone
     whatsappNumber: '254722380138'        // Replace with actual WhatsApp (no +)
   },

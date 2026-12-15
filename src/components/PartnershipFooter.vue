@@ -35,7 +35,7 @@ const isFormValid = computed(() => {
 
 const whatsappUrl = computed(() => {
   const text = [
-    'Hello Noviie Adventures Limited,',
+    'Hello Noviie Aventures Limited,',
     `Name: ${form.name.trim() || 'Prospective Partner'}`,
     form.organization.trim() ? `Organization: ${form.organization.trim()}` : '',
     `Interest: ${form.interest}`,
