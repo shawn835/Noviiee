@@ -3,13 +3,20 @@ import poultryImg from '../assets/images/poultry.jpg'
 import sheepImg from '../assets/images/sheep.jpg'
 import meatGoatsImg from '../assets/images/meat-goats.jpg'
 import dairyGoatsImg from '../assets/images/dairy-goats.jpg'
+import hayBales from '../assets/images/hay-bales.jpg'
+import slattedHouse from '../assets/images/slatted-house.jpg'
+import poultryHouse from '../assets/images/poultry-coop.jpg'
+import nappier from '../assets/images/nappier.jpg'
+import boreholeImg from '../assets/images/borehole.jpg'
+
 
 export const navLinks = [
   { id: 'overview', label: 'Overview' },
   { id: 'about', label: 'About & Impact' },
   { id: 'enterprises', label: 'Value Chains' },
   { id: 'financials', label: 'Budget & Roadmap' },
-  { id: 'sustainability', label: 'Sustainability' }
+  { id: 'sustainability', label: 'Sustainability' },
+  { id: 'gallery', label: 'Gallery' }
 ]
 
 export const heroData = {
@@ -390,4 +397,89 @@ export const sustainabilityData = {
     statement:
       'All funding received will be utilized exclusively for approved agricultural project activities in full compliance with applicable Kenyan laws, environmental regulations, and institutional due-diligence standards.'
   }
+}
+
+
+
+export const galleryData = {
+  eyebrow: 'On the Ground in Naivasha',
+  title: 'Farm & Value Chain Gallery',
+  lead: 'A visual look at our indigenous poultry, small ruminant enterprises, fodder cultivation, and borehole water infrastructure.',
+  categories: [
+    { key: 'all', label: 'All Photos' },
+    { key: 'livestock', label: 'Poultry & Livestock' },
+    { key: 'infrastructure', label: 'Land, Fodder & Water' }
+  ],
+  items: [
+    {
+      id: 'gal-1',
+      title: 'Free-Range Pasture & Farm Grounds',
+      category: 'infrastructure',
+      caption: '5–10 acres of family-owned agricultural land in Naivasha Sub-County.',
+      image: heroFarmImg
+    },
+    {
+      id: 'gal-2',
+      title: 'Indigenous Kienyeji Poultry',
+      category: 'livestock',
+      caption: 'Hardy local chicken breeds raised for quality table eggs and meat.',
+      image: poultryImg
+    },
+    {
+      id: 'gal-3',
+      title: 'Meat Sheep Unit',
+      category: 'livestock',
+      caption: 'Healthy breeding and fattening flock managed on rotational pasture.',
+      image: sheepImg
+    },
+    {
+      id: 'gal-4',
+      title: 'Meat & Breeding Goats',
+      category: 'livestock',
+      caption: 'Resilient goat herd supplying regional meat markets and breeding stock.',
+      image: meatGoatsImg
+    },
+    {
+      id: 'gal-5',
+      title: 'Dairy Goat Enterprise',
+      category: 'livestock',
+      caption: 'High-yielding dairy goats paired with hygienic milk-handling standards.',
+      image: dairyGoatsImg
+    },
+    {
+      id: 'gal-6',
+      title: 'Fodder & Borehole Water Systems',
+      category: 'infrastructure',
+      caption: 'On-farm fodder cultivation supported by reliable borehole water reticulation.',
+      image: boreholeImg
+    },
+  {
+    id: 'gal-7',
+    title: 'Hay Bales & Fodder Storage',
+    category: 'infrastructure',
+    caption: 'Baled hay and fodder storage for year-round livestock feed supply.',
+    image: hayBales
+  },
+  {
+    id: 'gal-8',
+    title: 'Slatted Livestock Housing',
+    category: 'infrastructure',
+    caption: 'Raised slatted housing for sheep and goats to ensure hygiene and comfort.',
+    image: slattedHouse
+  }
+,  {
+    id: 'gal-9',
+    title: 'Poultry Coop & Feeding Area',
+    category: 'infrastructure',
+    caption: 'Well-ventilated poultry coop with feeders and drinkers for indigenous chickens.',
+    image: poultryHouse
+  },
+  {
+    id: 'gal-10',
+    title: 'Nappier Grass Fodder Cultivation',
+    category: 'infrastructure',
+    caption: 'High-yielding Nappier grass grown for livestock feed and fodder conservation.',
+    image: nappier
+  }
+  ]
 }
