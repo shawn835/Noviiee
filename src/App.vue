@@ -1,47 +1,21 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
+import NavBar from './components/NavBar.vue'
+import HeroSection from './components/HeroSection.vue'
+import AboutImpact from './components/AboutImpact.vue'
+import ValueChains from './components/ValueChains.vue'
+import InvestmentRoadmap from './components/InvestmentRoadmap.vue'
+import SustainabilityGovernance from './components/SustainabilityGovernance.vue'
+import PartnershipFooter from './components/PartnershipFooter.vue'
 </script>
 
 <template>
-  <header>
-    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
-
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
-  </header>
-
+  <NavBar />
   <main>
-    <TheWelcome />
+    <HeroSection />
+    <AboutImpact />
+    <ValueChains />
+    <InvestmentRoadmap />
+    <SustainabilityGovernance />
+    <PartnershipFooter />
   </main>
 </template>
-
-<style scoped>
-header {
-  line-height: 1.5;
-}
-
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
-}
-
-@media (min-width: 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
-  }
-
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
-}
-</style>
